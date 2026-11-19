@@ -22,8 +22,8 @@
 
 ## Hi there 👋
 
-- 🎓 I'm a university student graduating in 2026.
-- 📱 I have secured a job as an iOS developer starting next year.
+- 📱 I'm an iOS developer.
+- 🎓 Graduated from university in 2026.
 - 🔗 Here is my portfolio: [se1getsu.github.io/portfolio](https://se1getsu.github.io/portfolio)
 
 ## GitHub Stats
